@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+logs/*.log
+logs/*.json
+config/certs/
+cn project.pdf
+secure_remote_command_execution_cn_project.pdf

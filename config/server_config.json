@@ -1,0 +1,91 @@
+{
+  "host": "127.0.0.1",
+  "port": 5000,
+  "secure_port": 5443,
+  "backlog": 10,
+  "socket_timeout_seconds": 15,
+  "command_timeout_seconds": 10,
+  "max_output_bytes": 16384,
+  "audit_log_path": "logs/audit.log",
+  "user_db_path": "config/users.json",
+  "command_working_directory": ".",
+  "tls": {
+    "certfile": "config/certs/server.crt",
+    "keyfile": "config/certs/server.key",
+    "cafile": "config/certs/server.crt"
+  },
+  "allowed_commands": {
+    "date": {
+      "variants": [
+        []
+      ]
+    },
+    "uptime": {
+      "variants": [
+        []
+      ]
+    },
+    "whoami": {
+      "variants": [
+        []
+      ]
+    },
+    "hostname": {
+      "variants": [
+        []
+      ]
+    },
+    "pwd": {
+      "variants": [
+        []
+      ]
+    },
+    "id": {
+      "variants": [
+        []
+      ]
+    },
+    "uname": {
+      "variants": [
+        [
+          "-a"
+        ],
+        [
+          "-m"
+        ],
+        [
+          "-s"
+        ],
+        [
+          "-r"
+        ]
+      ]
+    },
+    "ls": {
+      "variants": [
+        [],
+        [
+          "-l"
+        ],
+        [
+          "-a"
+        ],
+        [
+          "-la"
+        ],
+        [
+          "-al"
+        ],
+        [
+          "."
+        ]
+      ]
+    },
+    "echo": {
+      "freeform": true,
+      "max_args": 12,
+      "max_arg_length": 80
+    }
+  }
+}
+

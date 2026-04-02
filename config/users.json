@@ -1,0 +1,8 @@
+{
+  "users": {
+    "student": {
+      "password_hash": "pbkdf2_sha256$120000$f10d4de2e277de6b653ec89198501d1f$6279de9b8cc45539e31032ba8c9027331d44167f951e6dc500cae9c3b33efe1c"
+    }
+  }
+}
+
